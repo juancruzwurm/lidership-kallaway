@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lidership · Kallaway"
+  short_description: "Reels con cámara y gráficos · Juan Cruz Wurm (@cruzwurm)"
+  default_prompt: "Usá $lidership-kallaway para editar este video vertical con el estilo Lidership."
